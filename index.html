@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css"> 
+    <link href="./bootstrap-5.1.3-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="./bootstrap-icons-1.9.1/bootstrap-icons.css" rel="stylesheet">
+    <script src="./bootstrap-5.1.3-dist/js/bootstrap.min.js" defer></script>
+    <script src="./anim.js" defer></script>
+    <title>AEENI - 2022</title>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#clubs_nav" data-bs-offset="250">
+
+    <!--BAR DE NAVIGATION-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light mb-2 sticky-top">
+        <div class="container-fluid">
+            <img class="nav-brand" src="./LOGO-20220813T054807Z-001/LOGO/AEENI/Logo AEENI Alternative.jpg" alt="Log AEENI" width="100">
+            <div class="navbar-text text-center text-danger display-6 border-end border-start border-5 px-4" id="aeeni"><span id="ae">AE</span>ENI <span class="bi-people-fill"></span></div>
+            <button id="out" class="navbar-toggler text-danger" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="bi-list text-danger"></span></button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="nav nav-tabs me-auto px-5 ms-5" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link text-danger active" data-bs-toggle="tab" href="#home"><span class="bi-newspaper"></span> ACTUALITE</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" data-bs-toggle="tab" href="#clubs"><span class="bi-snow2"></span> CLUBS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" data-bs-toggle="tab" href="#int"><span class="bi-ubuntu"></span> INTERACTION</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-danger" data-bs-toggle="tab" href="#part"><span class="bi-microsoft-teams"></span> PARTENAIRES</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="text" placeholder="Recherche">
+                    <button class="btn btn-danger" type="button"><span class="bi-search"></span></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!--BODY-->
+    <div class="tab-content">
+
+
+        <!-- CONTENU ACTUALITE-->
+        <div id="home" class="container tab-pane active">
+            <h3 class="text-muted mt-4"><i>IMPORTANT <span class="bi-megaphone"></span> </i></h3>
+            <div id="edt" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button"  data-bs-target="#edt" data-bs-slide-to="0" class="active bg-secondary"></button>
+                    <button type="button" data-bs-target="#edt" data-bs-slide-to="1" class=" bg-secondary"></button>
+                    <button type="button" data-bs-target="#edt" data-bs-slide-to="2" class=" bg-secondary"></button>
+                    <button type="button" data-bs-target="#edt" data-bs-slide-to="3" class=" bg-secondary"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="card shadow-lg mx-auto">
+                            <img src="./img/L1.jpg" width="50%" class="mx-auto" alt="L1">
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-lg mx-auto">
+                            <img src="./img/L2.jpg" width="50%" class="mx-auto" alt="L1">
+                        </div>  
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="card shadow-lg mx-auto">
+                            <img src="./img/L3.jpg" width="50%" class="mx-auto" alt="L1">
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="card shadow-lg mx-auto">
+                            <img src="./img/M1.jpg" width="50%" class="mx-auto" alt="L1">
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#edt" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon  bg-secondary"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#edt" data-bs-slide="next">
+                    <span  class="carousel-control-next-icon  bg-secondary"></span>
+                </button>
+            </div>
+        
+        
+            <h3 class="text-muted mt-5 py-5 border-top border-2"><i>Activités Recentes <span class="bi-activity"></span></i></h3>
+
+
+            <div class="card p-3 mb-3 col-12 rounded-5 shadow-lg mx-auto">
+                <img class="card-img-top mx-auto" src="./img/devhunt.jpg" style="width:70%;">
+                <div class="card-body">
+                    <h2 class="card-title">Dev-Hunt -- Edition I</h2>
+                    <p class="card-text">Ca commence bientôt les amis</p>
+                    <a href="#" class="btn btn-danger"> <span class="bi-image"></span> Gallerie</a>
+                </div>   
+            </div>
+            <div class="card p-3 mb-3 col-12 rounded-5 shadow-lg mx-auto">
+                <img class="card-img-top mx-auto" src="./img/smatchin.jpg" style="width:100%;">
+                <div class="card-body">
+                    <h2 class="card-title">Smatchin</h2>
+                    <p class="card-text"><b>VICTORY!!!</b><br> ENI 101 - 24 DEGS</p>
+                    <a href="#" class="btn btn-danger"> <span class="bi-image"></span> Gallerie</a>
+                </div>   
+            </div>
+
+
+            
+        </div>
+
+
+        <!--CONTENU CLUBS-->
+        <div id="clubs" class="container tab-pane fade">
+            <!--Nav for clubs-->    
+            <nav id="#club_nav" class="navbar navbar-expand-sm bg-light navbar-light fixed-bottom justify-content-center">
+                <button id="updown_clubs" class="navbar-toggler text-danger" type="button" data-bs-toggle="collapse" data-bs-target="#yournavbar">
+                    <span id="icon" class="bi-caret-up-fill text-dark"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="yournavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="#c2e">C2E</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#c3lf">C3LF</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#multi">Multimedia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#cybsec">CyberSecurity</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+                <!--C2E-->
+            <div id="c2e" class="card p-3 mb-5 border border-1 border-danger rounded-5 shadow-lg">
+                <img class="card-img-top mx-auto" src="./LOGO-20220813T054807Z-001/LOGO/CLUBS-ORGANISMES/C2E.png" style="width: 15rem;">
+                <div class="card-body">
+                    <h4 class="card-title">Club d'Entraide ENI</h4>
+                    <p class="card-text">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Vel fugiat iure explicabo culpa, quia facere est amet ducimus 
+                        dolores a maiores aliquam eaque possimus vero. Error qui vero 
+                        cupiditate corporis fuga sint dolor laboriosam ab alias est 
+                        iusto ducimus, incidunt, obcaecati praesentium architecto 
+                        deserunt nulla reiciendis harum? Dolores obcaecati nihil 
+                        maxime voluptas assumenda aliquid, cupiditate dignissimos 
+                        consequuntur magnam doloribus quidem, aperiam natus neque esse. 
+                        Voluptatibus quo tempore velit iure animi dolor nobis, labore 
+                        repellat voluptates incidunt molestiae non nihil nulla impedit 
+                        officiis quis delectus dolorum! Consequatur quia voluptates dolores 
+                        ratione id voluptas qui possimus enim reprehenderit tempore. 
+                    </p>
+                    <button class="btn btn-danger"><span class="bi-door-open-fill"></span> Consulter</button>
+                </div>   
+            </div>
+
+
+                <!--C3LF-->
+            <div id="c3lf" class="card p-3 mb-5 border border-1 border-danger rounded-5 shadow-lg">
+                <img class="card-img-top mx-auto" src="./LOGO-20220813T054807Z-001/LOGO/CLUBS-ORGANISMES/C3LF.jpg" style="width: 15rem;">
+                <div class="card-body">
+                    <h4 class="card-title">Club Linux et Logiciels Libres Fianarantsoa</h4>
+                    <p class="card-text">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores esse 
+                        officiis minus quam in itaque aut voluptatum voluptas iure, soluta magnam 
+                        recusandae repellat exercitationem numquam possimus dolorum hic iusto 
+                        quas excepturi quasi odit ipsa. Quos eos voluptatem illum tempore 
+                        excepturi unde numquam aperiam error. Reiciendis, suscipit quos. 
+                        Est atque in sapiente harum quasi, hic, consequuntur sint ad, doloremque 
+                        numquam error iusto optio temporibus quidem facere. Suscipit provident saepe 
+                        autem vel blanditiis molestiae doloremque, veritatis corporis modi omnis. 
+                        Mollitia dolorum dolores voluptatem quod omnis eius, exercitationem corporis 
+                        ex ea veritatis sapiente perspiciatis consequuntur obcaecati, tenetur 
+                        minus fugit. Soluta a sequi sint.
+                    </p>
+                    <button class="btn btn-danger"><span class="bi-door-open-fill"></span> Consulter</button>
+                </div>   
+            </div>
+
+                <!--Multimedia-->
+            <div id="multi" class="card p-3 mb-5 border border-1 border-danger rounded-5 shadow-lg">
+                <img class="card-img-top mx-auto" src="./LOGO-20220813T054807Z-001/LOGO/CLUBS-ORGANISMES/Multimedia.jpg" style="width: 15rem;">
+                <div class="card-body">
+                    <h4 class="card-title">Club Multimedia</h4>
+                    <p class="card-text">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid earum aut 
+                        voluptatum ut praesentium nulla, laboriosam minus necessitatibus 
+                        eos quo. Harum, similique, dolor, reiciendis nostrum suscipit sunt 
+                        dicta maiores at rerum natus reprehenderit impedit error consectetur? 
+                        Labore odit a dolores laborum, fugit aut commodi obcaecati animi sunt 
+                        nulla veniam numquam vitae eligendi, reprehenderit quos dolor asperiores 
+                        molestiae rerum, suscipit sapiente. Qui dolores voluptas nobis alias 
+                        ratione assumenda, architecto quaerat quod natus odit eveniet iusto 
+                        laudantium consequuntur a quae nemo cupiditate explicabo aspernatur magnam 
+                        fugiat. Quod eius odio itaque, voluptatibus fugit distinctio autem 
+                        fuga alias, voluptate consectetur nulla, repudiandae fugiat! Repudiandae, 
+                        unde necessitatibus in dolorum rem quae perspiciatis quaerat iure accusamus? 
+                        A, veniam. Ipsa, quam ut! Iste voluptate doloribus fugiat quasi.
+                    </p>
+                    <button class="btn btn-danger"><span class="bi-door-open-fill"></span> Consulter</button>
+                </div>   
+            </div>
+
+                <!--CYBERSECURITY-->
+            <div id="cybsec" class="card p-3 mb-5 border border-1 border-danger rounded-5 shadow-lg">
+                <img class="card-img-top mx-auto" src="./LOGO-20220813T054807Z-001/LOGO/CLUBS-ORGANISMES/Cybersec.jpg" style="width: 15rem;">
+                <div class="card-body">
+                    <h4 class="card-title">Club CyberSecurity</h4>
+                    <p class="card-text">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, excepturi beatae. 
+                        Voluptatum numquam cumque praesentium eligendi corporis debitis consequuntur 
+                        animi repellat vero at, vel aut, consequatur velit porro reiciendis adipisci 
+                        magni fugit. Delectus, modi dignissimos, magni, a quo saepe nemo sunt unde 
+                        suscipit aspernatur quia odit nulla recusandae dolorum ex officia? 
+                        Ab distinctio iure, vel saepe, dignissimos esse tempora voluptatum 
+                        veniam non accusamus ratione, unde optio? Est voluptas, molestias quo 
+                        nulla cum deserunt in sapiente aliquid laboriosam unde, quos dolores tempore 
+                        voluptatum temporibus necessitatibus ipsa aperiam asperiores blanditiis 
+                        possimus vel! Quidem error quae explicabo atque, a praesentium aspernatur nostrum 
+                        velit saepe qui tempora enim adipisci cupiditate, quod fuga ratione sint rerum 
+                        quisquam aut. Provident, beatae. 
+                    </p>
+                    <button class="btn btn-danger"><span class="bi-door-open-fill"></span> Consulter</button>
+                </div>   
+            </div>
+        </div>
+
+        <!--CONTENU INTERACTION-->
+        <div id="int" class="container tab-pane fade">
+
+
+            <h1 class="text-muted ms-3"><i><span class="bi-coin"></span> Ventes</i></h1>
+            <div class="row justify-content-center">
+                <div class="col-8 col-md-5">
+                    <div class="card shadow-lg p-4 mb-3">
+                        <img src="./VENTES/Asset 3@2x.png" alt="" class="card-img"  width="auto">
+                        <div class="card-body">
+                            <h3 class="card-title text-center"><b>Bandana noir ALEFA-ENI</b></h3>
+                            <h1 class="text-center"><b style="color: brown;">7.000 Ar</b></h1>
+                            <a href="#" class="btn btn-outline-danger float-end">Participer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8 col-md-5">
+                    <div class="card shadow-lg p-4 mb-3">
+                        <img src="./VENTES/Asset 6@2x.png" alt="" class="card-img"  width="auto">
+                        <div class="card-body">
+                            
+                            <h3 class="card-title text-center"><b>Bandana Rouge ALEFA-ENI</b></h3>
+                            <h1 class="text-center"><b style="color: brown;">7.000 Ar</b></h1>
+                            <a href="#" class="btn btn-outline-danger float-end">Participer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8 col-md-5">
+                    <div class="card shadow-lg p-4 mb-3">
+                        <img src="./VENTES/Mug-dos1.png" alt="" class="card-img"  width="auto">
+                        <div class="card-body">
+                            <h3 class="card-title text-center"><b>MUG ALEFA-ENI</b></h3>
+                            <h1 class="text-center"><b style="color: brown;">27.000 Ar</b></h1>
+                            <a href="#" class="btn btn-outline-danger float-end">Participer</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8 col-md-5">
+                    <div class="card shadow-lg p-4 mb-3">
+                        <img src="./VENTES/mockup-TSHIRT-ALEF-ENI 3.png" alt="" class="card-img"  width="auto">
+                        <div class="card-body">
+                            
+                            <h3 class="card-title text-center"><b>T-SHIRT ALEFA-ENI</b></h3>
+                            <h1 class="text-center"><b style="color: brown;">30.000 Ar</b></h1>
+                            <a href="#" class="btn btn-outline-danger float-end">Participer</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                
+                
+            <div class="contact mt-5 py-5 border-top border-2 ">
+                <h1 class="text-muted ms-3"><i><span class="bi-telephone-fill"></span> Contacts</i></h1>
+                <div class="row justify-content-evenly">
+                    <div class="card col-8 col-md-5 col-xl-3 mx-2 m-2 rounded-5 shadow-lg p-4" >
+                        <img class="card-img-top mx-auto" src="./img/RALINIRINA Rosa Elysabeth.jpg" >
+                        <div class="card-body">
+                            <h4 class="card-title">RALINIRINA Rosa Elysabeth</h4>
+                            <p class="card-text text-muted">Présidente AEENI</p>
+                            <a href="#" class="btn btn-danger"> <span class="bi-telephone-fill"></span> Contacter</a>
+                        </div>   
+                    </div>
+
+                    <div class="card col-8  col-md-5 col-xl-3 mx-2 m-2 rounded-5 shadow-lg p-4" >
+                        <img class="card-img-top mx-auto" src="./img/RAMAHALIARIVO Lanja Iarinaly.jpg" >
+                        <div class="card-body">
+                            <h4 class="card-title">RAMAHALIARIVO Lanja Iarinaly</h4>
+                            <p class="card-text text-muted">Responsable Réseaux</p>
+                            <a href="#" class="btn btn-danger"> <span class="bi-telephone-fill"></span> Contacter</a>
+                        </div>   
+                    </div>
+
+                    <div class="card col-8  col-md-5 col-xl-3 mx-2 m-2 rounded-5 shadow-lg p-4" >
+                        <img class="card-img-top mx-auto" src="./img/RAZAVONJY Fanahy.jpg" >
+                        <div class="card-body">
+                            <h4 class="card-title">RAZAVONJY Fanahy Hajatina</h4>
+                            <p class="card-text text-muted">Responsable adjoint communication </p>
+                            <a href="#" class="btn btn-danger"> <span class="bi-telephone-fill"></span> Contacter</a>
+                        </div>   
+                    </div>
+
+                    <div class="card col-8  col-md-5 col-xl-3 mx-2 m-2 rounded-5 shadow-lg p-4" >
+                        <img class="card-img-top mx-auto" src="./img/RAZAFINJATO RAMAROVELO Fanomezantsoa Lydia.jpeg" >
+                        <div class="card-body">
+                            <h4 class="card-title">RAZAFINJATO RAMAROVELO Fanomezantsoa Lydia</h4>
+                            <p class="card-text text-muted">Responsable bourse</p>
+                            <a href="#" class="btn btn-danger"> <span class="bi-telephone-fill"></span> Contacter</a>
+                        </div>   
+                    </div>
+
+                    <div class="card col-8  col-md-5 col-xl-3 mx-2 m-2 rounded-5 shadow-lg p-4" >
+                        <img class="card-img-top mx-auto" src="./img/ANDRIAFETIARISON Jules Michel.jpg" >
+                        <div class="card-body">
+                            <h4 class="card-title">ANDRIAFETIARISON Jules Michel</h4>
+                            <p class="card-text text-muted">Responsable logistique</p>
+                            <a href="#" class="btn btn-danger"> <span class="bi-telephone-fill"></span> Contacter</a>
+                        </div>   
+                    </div>
+
+                    <div class="card col-8  col-md-5 col-xl-3 mx-2 m-2 rounded-5 shadow-lg p-4" >
+                        <img class="card-img-top mx-auto" src="./img/MIARINIAINA Lai Troy Mi Erica.JPG" >
+                        <div class="card-body">
+                            <h4 class="card-title">MIARINIAINA Lai Troy Mi Erica</h4>
+                            <p class="card-text text-muted">Responsables vente et marketing</p>
+                            <a href="#" class="btn btn-danger"> <span class="bi-telephone-fill"></span> Contacter</a>
+                        </div>   
+                    </div>
+                </div>
+            </div>
+            
+
+
+
+        </div>
+
+
+        <!--CONTENY PARTENAIRES-->
+        <div id="part" class="container tab-pane fade">
+            <!--Nav for clubs-->    
+            <nav id="#part_nav" class="navbar navbar-expand-sm bg-light navbar-light fixed-bottom justify-content-center">
+                <button id="updown_part" class="navbar-toggler text-danger" type="button" data-bs-toggle="collapse" data-bs-target="#hisnavbar">
+                    <span id="icon_part" class="bi-caret-up-fill text-dark"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="hisnavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="#arato">ARATO</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#akata">AKATA</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#kalybot">KalyBot</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#mahnum">Mahefa Numerique</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#nga">NGA</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+                <!--ARATO-->
+            <div id="arato" class="p-3 mb-5 ">
+                <div class="row d-flex justify-content-evenly">
+                <div class="col-4 p-1">
+                    <img src="./LOGO-20220813T054807Z-001/LOGO/PARTENAIRES/logo-arato.jpg" alt="ARATO" width="100%">
+                </div>
+                <div class="col-6 p-3">
+                    <h3 class="text-center"><i>ARATO</i></h3>
+                    <blockquote class="blockquote">
+                        <p class="text-muted">
+                            Qui est ARATO  ?<br>
+                            ARATO est une ESN ( Entreprise de Services du Numérique) 
+                            existant à Madagascar, situé plus exactement à Fianarantsoa, 
+                            spécialisée en développement d’application mobile et web sur mesure.
+                        </p>
+                        <h4 class="text-center"><i><u>Missions</u></i></h4>
+                        <p class="lead">
+                            ☆ Urbanisation des SI <br>
+                            ☆ Externalisation des services informatiques <br>
+                            ☆ Développement et implémentation des algorithmes IA <br>
+                            ☆ Formation : formation de renforcement de capacité et préparation à des certifications internationales. 
+                        </p>
+                        <footer class="blockquote-footer">
+                            From Facebook Page
+                        </footer>
+                    </blockquote>
+                    <div class="links float-end me-5">
+                        <span class="bi-facebook border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                        <span class="bi-linkedin border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                        <span class="bi-twitter border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+
+                <!--AKATA-->
+            <div id="akata" class="p-3 mb-5 ">
+                <div class="row d-flex justify-content-evenly">
+                    <div class="col-6 p-3">
+                        <h4 class="text-center"><i>AKATA</i></h4>
+                        <blockquote class="blockquote">
+                            <p class="text-muted">
+                                L’agence accompagne maintenant les professionnels et 
+                                les entreprises dans leurs projets en créant des sites 
+                                web, des applications mobiles et desktop. De plus, 
+                                AKATA GOAVANA n’est pas seulement une agence pour travailler, 
+                                mais c’est également un lieu de formation pratique pour les 
+                                étudiants issus du parcours informatique, en particulier de 
+                                l’ENI ou l’Ecole Nationale d’Informatique. Elle propose une 
+                                alternance pour que ces étudiants puissent acquérir des compétences.
+                            </p>
+                            <footer class="blockquote-footer">
+                                From Facebook Page
+                            </footer>
+                        </blockquote>
+                        <div class="links float-start ms-5">
+                            <span class="bi-facebook border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-linkedin border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-twitter border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                        </div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <img src="./LOGO-20220813T054807Z-001/LOGO/PARTENAIRES/akata logo.png" alt="ARATO" width="100%">
+                    </div>
+                </div>
+            </div>
+
+            <!--KALYBOT-->
+            <div id="kalybot" class="p-3 mb-5 ">
+                <div class="row d-flex justify-content-evenly">
+                    <div class="col-4 p-1">
+                        <img src="./LOGO-20220813T054807Z-001/LOGO/PARTENAIRES/Kalybot Logo.png" alt="ARATO" width="100%">
+                    </div>
+                    <div class="col-6 p-3">
+                        <h4 class="text-center"><i>KALYBOT</i></h4>
+                        <blockquote class="blockquote">
+                            <p class="text-muted">
+                                Kalybot, la plateforme pour commander votre plat à emporter et amuse-gueule<br>
+                                "Kalybot est LA solution pour vos livraisons de repas pour votre pause déjeuner : 
+                                Bons pour vous, Bons pour la planète et Bons tout court." <br>Comme Joseph, 
+                                téléchargez notre livre blanc pour découvrir nos 7 actions concrètes à mettre 
+                                en place dès maintenant dans votre #entreprise pour dynamiser votre politique 
+                                #RSE
+                            </p>
+                            <footer class="blockquote-footer">
+                                From Facebook Page
+                            </footer>
+                        </blockquote>
+                        <p style="font-size: 0.4cm;">
+                            #livreblanc #engagement <br> www.kalybot.com
+                        </p>
+                        <div class="links float-end me-5">
+                            <span class="bi-facebook border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-linkedin border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-twitter border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                <!--Mahefa Numerique-->
+            <div id="mahnum" class="p-3 mb-5 ">
+                <div class="row d-flex justify-content-evenly">
+                    
+                    <div class="col-6 p-3">
+                        <h4 class="text-center"><i>MAHEFA NUMERIQUE</i></h4>
+                        <blockquote class="blockquote">
+                            <p class="text-muted">
+                                C'est un privilège d'avoir pu appliquer de l'apprentissage fédéré pour un de 
+                                nos clients. L'apprentissage fédéré avec confidentialité différentielle est 
+                                l'une des dernières technologies d'amélioration de la confidentialité, car 
+                                nous travaillons constamment à améliorer la confidentialité des utilisateurs 
+                                de nos clients.
+                            </p>
+                            <footer class="blockquote-footer">
+                                From Facebook Page
+                            </footer>
+                        </blockquote>
+                        <p style="font-size: 0.4cm;">
+                            Mahefa Numeric, votre équipe de service numérique<br> 
+                            Contact : contact@mahefa.company
+                        </p>
+                        <div class="links float-start ms-5">
+                            <span class="bi-facebook border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-linkedin border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-twitter border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                        </div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <img src="./LOGO-20220813T054807Z-001/LOGO/PARTENAIRES/Mahefa Numeric - Logo.png" alt="ARATO" width="100%">
+                    </div>
+                </div>
+            </div>
+
+                <!--NGA-->
+            <div id="nga" class="p-3 mb-5 ">
+                <div class="row d-flex justify-content-evenly">
+                    <div class="col-4 p-1">
+                        <img src="./LOGO-20220813T054807Z-001/LOGO/PARTENAIRES/NGA.png" alt="ARATO" width="100%">
+                    </div>
+                    <div class="col-6 p-3">
+                        <h4 class="text-center"><i>NGA</i></h4>
+                        <blockquote class="blockquote">
+                            <p class="text-muted">
+                                Construire une bonne expérience client ne se 
+                                fait pas par accident. Cela arrive par conception". 
+                                Telle est la devise de la NG Innovation qui est une 
+                                start-up avec des objectifs énormes.<br>
+                                NG Academy vise à construire un projet professionnel 
+                                réaliste et favoriser l'agilité des parcours ainsi que 
+                                de faire du territoire d'exercice concerné au moteur 
+                                de développement économique.
+                            </p>
+                            <footer class="blockquote-footer">
+                                From Facebook Page
+                            </footer>
+                        </blockquote>
+                        <div class="links float-end me-5">
+                            <span class="bi-facebook border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-linkedin border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                            <span class="bi-twitter border-0 rounded-5 btn btn-outline-danger" style="font-size: 0.8cm;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+        
+</div>
+    
+</body>
+</html>

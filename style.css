@@ -1,0 +1,32 @@
+/*.tab-content{
+  margin-top: 2.5cm;
+}*/
+
+body{
+  position: relative;
+}
+
+#haut{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 3;
+}
+
+
+#aeeni {
+  font-style: italic;
+}
+
+#ae{
+  color: black;
+  font-style: normal;
+}
+
+#clubs .nav-link{
+  transition: 1s;
+}
+
+/*#clubs .nav-link:hover{
+  border-bottom: solid 1px;
+}*/
